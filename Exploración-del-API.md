@@ -11,7 +11,8 @@
 canon 1 voz 2 indice 3  cp con
 canon 2 voz 5 indice 7
 # Ventanas
-````
+
+```
 (len inf)   
 r 2:3:5
 ref 2
@@ -79,6 +80,7 @@ $ every 3
 
 
 # Arquitectura
+```
 cálculos temporales -> secuenciador de voz -> api
                                            -> parser
 calculos temporales -> secuenciador de voz -> secuenciador de voces -> api
@@ -90,3 +92,4 @@ calculos temporales -> secuenciador de voz -> secuenciador de voces -> api
                     -> secuenciador de voz -> secuenciador de voces -> api
                                                                     -> parser
                                                                     -> api
+```
