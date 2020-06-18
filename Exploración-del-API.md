@@ -1,12 +1,13 @@
-1 puede tocar un segmento de un """"canon""""
-2 cualquier voz puede ser la voz de referencia
-3 Se pueden filtrar, por cada voz, cuáles eventos se ejecutan y cuáles no
-4 Efectos temporales 
-5 las voces son independientes del sonido
-6 varias voces pueden tener una misma acción
-7 cada voz puede tener una acción distinta
-8 pueden quitarse y agregarse voces sin ningún problema
-9 múltiples puntos de convergencia: Una voz como pivote o relaciones entre voces definidas por el tocador
+#Requerimientos
+1. puede tocar un segmento de un """"canon""""
+2. cualquier voz puede ser la voz de referencia
+3. Se pueden filtrar, por cada voz, cuáles eventos se ejecutan y cuáles no
+4. Efectos temporales 
+5. las voces son independientes del sonido
+6. varias voces pueden tener una misma acción
+7. cada voz puede tener una acción distinta
+8. pueden quitarse y agregarse voces sin ningún problema
+9. múltiples puntos de convergencia: Una voz como pivote o relaciones entre voces definidas por el tocador
 
 canon 1 voz 2 indice 3  cp con
 canon 2 voz 5 indice 7
