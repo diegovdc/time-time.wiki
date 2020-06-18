@@ -69,12 +69,13 @@ $ every 3
 2 xo x:bd bd o: hh
 ```
 
-#Tipos de loop
+# Tipos de loop
 ```
-   1 2 3 4 5       1 2 3 4 5
-                 1 2 3 4 5
-1 2 3 4 5 1 2 3 4 5 1 2 3 4 5
-1  2  3  4  5   1  2  3  4  5
+1  2  3  4  5   1  2  3  4  5  // voz principal
+  1 2 3 4 5       1 2 3 4 5   // cp en 3 
+                 1 2 3 4 5    // no loop
+1 2 3 4 5 1 2 3 4 5 1 2 3 4 5 // voz en repetición infinita, cp en 1
+
 ```
 
 
